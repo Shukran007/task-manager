@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Organize your day</p>
+        <h1>Personal Task Manager</h1>
+      </div>
+    </header>
+
+    <section class="task-entry">
+      <form id="task-form" class="task-form">
+        <label for="task-input" class="task-label">New task</label>
+        <div class="input-row">
+          <input id="task-input" name="task" type="text" placeholder="Add a new task..." autocomplete="off" />
+          <button type="submit" class="button">Add</button>
+        </div>
+      </form>
+      <p id="feedback" class="feedback"></p>
+    </section>
+
+    <section class="task-list-section">
+      <div class="task-list-header">
+        <h2>Your tasks</h2>
+        <p id="task-count" class="task-count">0 tasks</p>
+      </div>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
